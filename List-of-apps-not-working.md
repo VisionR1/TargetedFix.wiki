@@ -10,3 +10,17 @@ Zygisk code only runs inside zygote-spawned app processes, so the shell (which i
 - **/system/bin/getprop is a native binary running as its own process (or under the shell).**
 - **Module injects into app processes (those in target.txt) and hooks the property APIs there. It does not inject into the separate getprop process.**
 - **Therefore getprop will always read the real system properties unless you change them system-wide or replace/hook the getprop binary.**
+
+
+
+
+
+NOTE:
+
+**Key Attestation (io.github.vvb2060.keyattestation).**
+
+**I don't know exactly, but i suspect like terminal, get the system properties directly.**
+
+**So, any module which change value via zygisk, is not enough.**
+
+**Need more advanced methods, like Tricky Store.**
