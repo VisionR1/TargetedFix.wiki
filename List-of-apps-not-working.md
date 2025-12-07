@@ -15,7 +15,7 @@ Zygisk code only runs inside zygote-spawned app processes, so the shell (which i
 
 
 
-NOTE:
+**NOTE:**
 
 **Key Attestation (io.github.vvb2060.keyattestation).**
 
