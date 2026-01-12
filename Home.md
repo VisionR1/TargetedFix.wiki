@@ -11,6 +11,41 @@ Welcome to the TargetedFix wiki!
 - **The fix.json/prop, is the file which write the FP.**
 
 <details>
+  <summary>example.fix.prop</summary>
+
+```  
+# Build Fields
+MANUFACTURER=
+MODEL=
+FINGERPRINT=
+BRAND=
+PRODUCT=
+DEVICE=
+RELEASE=
+ID=
+INCREMENTAL=
+TYPE=
+TAGS=
+SECURITY_PATCH=
+DEVICE_INITIAL_SDK_INT=
+
+# System Properties
+*.build.id=
+*.security_patch= 
+*api_level=
+
+# Advanced Settings
+spoofBuild=1
+spoofProps=
+spoofProvider=
+spoofSignature=
+verboseLogs=
+
+```
+
+</details>
+
+<details>
   <summary>example.fix.json</summary>
 
 ```
@@ -48,39 +83,4 @@ Welcome to the TargetedFix wiki!
   
 </details>
 
-<details>
-  <summary>example.fix.prop</summary>
-
-```  
-# Build Fields
-MANUFACTURER=
-MODEL=
-FINGERPRINT=
-BRAND=
-PRODUCT=
-DEVICE=
-RELEASE=
-ID=
-INCREMENTAL=
-TYPE=
-TAGS=
-SECURITY_PATCH=
-DEVICE_INITIAL_SDK_INT=
-
-# System Properties
-*.build.id=
-*.security_patch= 
-*api_level=
-
-# Advanced Settings
-spoofBuild=1
-spoofProps=
-spoofProvider=
-spoofSignature=
-verboseLogs=
-
-```
-
-</details>
-
-Note: You can remove the  Advanced Settings if no needed.
+**Note: You can remove the  Advanced Settings if no needed.**
