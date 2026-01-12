@@ -1,8 +1,8 @@
-Welcome to the TargetedFix wiki!
+**Welcome to the TargetedFix wiki!**
 
 **The Basic of TargetedFix**
 
-- **The target.txt & the .json/prop is located to data/adb/modules/targetedfix/config​/**
+- **The target.txt & the .prop/json is located to data/adb/modules/targetedfix/config​/**
 
 - **With TargetedFix can "fix" multiple target.​**
 
